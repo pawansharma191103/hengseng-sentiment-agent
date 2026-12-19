@@ -1,0 +1,11 @@
+horizon,rmse_pct,mae_pct,mape_price_pct,directional_acc_pct,spearman_ic,sharpe_ann,cum_return_pct,max_drawdown_pct,n_oos,model,beat_naive_rmse
+1h_sentiment,1.1301,0.6898,0.6904,50.0,0.0,0.0,0.0,0.0,765,Naive Persistence,False
+1h_sentiment,1.2207,0.7889,0.7892,51.07,0.0425,-0.99,-3.17,-6.11,765,Ridge,False
+1h_sentiment,1.1635,0.7288,0.7294,51.36,0.0344,-0.92,-3.02,-6.95,765,ElasticNet,False
+1h_sentiment,1.1608,0.7269,0.7276,51.64,-0.0006,-0.34,-1.1,-8.21,765,RandomForest,False
+1h_sentiment,1.1831,0.7466,0.7473,51.64,-0.011,-1.82,-4.67,-12.68,765,GradientBoosting,False
+1d_price_tech,3.226,2.3782,2.3888,50.0,0.0,0.0,0.0,0.0,585,Naive Persistence,False
+1d_price_tech,3.3188,2.4347,2.44,53.11,0.0199,0.1,-1.12,-21.24,585,Ridge,False
+1d_price_tech,3.3346,2.4437,2.4484,53.81,0.0244,0.57,6.46,-19.78,585,ElasticNet,False
+1d_price_tech,3.2918,2.4048,2.4113,55.88,-0.0802,1.24,18.64,-22.71,585,RandomForest,False
+1d_price_tech,3.3665,2.4396,2.448,55.71,-0.0383,-0.03,-2.97,-24.69,585,GradientBoosting,False

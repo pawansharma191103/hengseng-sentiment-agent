@@ -1,0 +1,118 @@
+exchanges:
+  HKEX:
+    name: "Hong Kong Stock Exchange (Hang Seng)"
+    currency: "HKD"
+    timezone: "Asia/Hong_Kong"
+    utc_offset_hours: 8
+    session_open_utc: "01:30"   # 09:30 HKT
+    session_close_utc: "08:00"  # 16:00 HKT
+    primary_sources:
+      - lihkg
+      - telegram_hk
+    bonus_sources:
+      - aastocks
+    assets:
+      - ticker: "0700.HK"
+        short_code: "00700"
+        name: "Tencent Holdings"
+        local_name: "騰訊控股"
+        sector: "Technology / Internet"
+        cashtags: ["$0700.HK", "$0700", "$700", "#0700HK", "#Tencent"]
+        keywords: ["Tencent", "騰訊", "腾讯", "0700", "700.HK", "WeChat", "微信", "騰訊控股", "腾讯控股"]
+        reference_price: 418.40
+        annual_vol: 0.34
+      - ticker: "9988.HK"
+        short_code: "09988"
+        name: "Alibaba Group"
+        local_name: "阿里巴巴-W"
+        sector: "E-Commerce / Cloud"
+        cashtags: ["$9988.HK", "$9988", "$BABA", "#9988HK", "#Alibaba"]
+        keywords: ["Alibaba", "阿里", "阿里巴巴", "9988", "BABA", "Taobao", "淘寶"]
+        reference_price: 86.25
+        annual_vol: 0.39
+      - ticker: "3690.HK"
+        short_code: "03690"
+        name: "Meituan"
+        local_name: "美團-W"
+        sector: "Consumer Platforms"
+        cashtags: ["$3690.HK", "$3690", "#3690HK", "#Meituan"]
+        keywords: ["Meituan", "美團", "美团", "3690", "Keeta", "外賣", "外卖"]
+        reference_price: 162.80
+        annual_vol: 0.44
+      - ticker: "1810.HK"
+        short_code: "01810"
+        name: "Xiaomi Corp"
+        local_name: "小米集團-W"
+        sector: "Hardware / EV"
+        cashtags: ["$1810.HK", "$1810", "#1810HK", "#Xiaomi"]
+        keywords: ["Xiaomi", "小米", "1810", "SU7", "小米汽車"]
+        reference_price: 31.65
+        annual_vol: 0.41
+      - ticker: "1211.HK"
+        short_code: "01211"
+        name: "BYD Company"
+        local_name: "比亞迪股份"
+        sector: "EV / Batteries"
+        cashtags: ["$1211.HK", "$1211", "$BYDDY", "#1211HK", "#BYD"]
+        keywords: ["BYD", "比亞迪", "比亚迪", "1211", "刀片電池", "電動車", "电动车"]
+        reference_price: 274.20
+        annual_vol: 0.36
+
+  KRX:
+    name: "Korea Exchange (KOSPI)"
+    currency: "KRW"
+    timezone: "Asia/Seoul"
+    utc_offset_hours: 9
+    session_open_utc: "00:00"   # 09:00 KST
+    session_close_utc: "06:30"  # 15:30 KST
+    primary_sources:
+      - naver_board
+      - telegram_kr
+    bonus_sources:
+      - daum_finance
+    assets:
+      - ticker: "005930.KS"
+        short_code: "005930"
+        name: "Samsung Electronics"
+        local_name: "삼성전자"
+        sector: "Semiconductors"
+        cashtags: ["$005930.KS", "$005930", "#삼성전자", "#삼전"]
+        keywords: ["Samsung Electronics", "삼성전자", "삼전", "005930", "HBM", "파운드리"]
+        reference_price: 54800.0
+        annual_vol: 0.30
+      - ticker: "000660.KS"
+        short_code: "000660"
+        name: "SK Hynix"
+        local_name: "SK하이닉스"
+        sector: "Semiconductors / HBM"
+        cashtags: ["$000660.KS", "$000660", "#SK하이닉스", "#하닉"]
+        keywords: ["SK Hynix", "SK하이닉스", "하이닉스", "하닉", "000660", "HBM3E"]
+        reference_price: 181500.0
+        annual_vol: 0.43
+      - ticker: "035420.KS"
+        short_code: "035420"
+        name: "NAVER Corp"
+        local_name: "네이버"
+        sector: "Internet / AI"
+        cashtags: ["$035420.KS", "$035420", "#네이버", "#NAVER"]
+        keywords: ["NAVER", "네이버", "035420", "HyperCLOVA", "하이퍼클로바"]
+        reference_price: 204500.0
+        annual_vol: 0.33
+      - ticker: "005380.KS"
+        short_code: "005380"
+        name: "Hyundai Motor"
+        local_name: "현대차"
+        sector: "Automotive / EV"
+        cashtags: ["$005380.KS", "$005380", "#현대차", "#현대자동차"]
+        keywords: ["Hyundai Motor", "현대차", "현대자동차", "005380", "아이오닉", "제네시스"]
+        reference_price: 213000.0
+        annual_vol: 0.31
+      - ticker: "035720.KS"
+        short_code: "035720"
+        name: "Kakao Corp"
+        local_name: "카카오"
+        sector: "Internet / Messaging"
+        cashtags: ["$035720.KS", "$035720", "#카카오", "#Kakao"]
+        keywords: ["Kakao", "카카오", "035720", "카카오톡", "카카오페이"]
+        reference_price: 38950.0
+        annual_vol: 0.38

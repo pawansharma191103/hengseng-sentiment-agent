@@ -1,0 +1,94 @@
+# ============================================================================
+# Verified Apify Actor IDs & Exa News Configuration
+# Include this file (or the actor IDs below) in your submission to Gilad so
+# the entire pipeline is 100% reproducible.
+# ============================================================================
+
+apify:
+  base_url: "https://api.apify.com/v2"
+  timeout_seconds: 240
+  sources:
+    lihkg:
+      actor_id: "claude_code_reviewer/lihkg-scraper"
+      alternate_actor_id: "claude_code_reviewer/lihkg-scraper-en"
+      exchange: "HKEX"
+      display_name: "LIHKG (連登 財經台)"
+      description: "Scrapes Hong Kong's LIHKG finance forum threads, keyword searches, timestamps, replies, and likes/dislikes."
+      mode: "search"
+      max_items_per_keyword: 25
+      cat_ids: ["15"]   # Category 15 = Finance (財經台)
+
+    telegram_hk:
+      actor_id: "apify/cheerio-scraper"
+      alternate_actor_id: "tri_angle/telegram-scraper"
+      exchange: "HKEX"
+      display_name: "Telegram (HK Finance)"
+      description: "Scrapes public Hong Kong equity Telegram channels via https://t.me/s/<channel> (FREE official Apify actor; extracts text, UTC timestamps, views, subscriber counts). Alt paid actor: tri_angle/telegram-scraper."
+      channels:
+        - "StockIntelligenceNews"
+        - "rthk_new_c"
+        - "Financial_Express"
+      max_pages_per_channel: 4
+
+    aastocks:
+      actor_id: "apify/cheerio-scraper"
+      exchange: "HKEX"
+      display_name: "AAStocks Portal"
+      enabled_by_default: false
+      description: "Configurable bonus actor targeting AAStocks public quote news & comment pages."
+      url_template: "https://www.aastocks.com/en/stocks/analysis/stock-aafn/{short_code}/0/all/1"
+
+    naver_board:
+      actor_id: "apify/cheerio-scraper"
+      enrichment_actor_id: "parseforge/naver-finance-scraper"
+      alternate_actor_id: "hwankatarinabluu/naver-finance-krx-scraper"
+      exchange: "KRX"
+      display_name: "Naver Finance (종목토론실)"
+      description: "Scrapes ticker-specific Naver Finance stock discussion board posts (KST->UTC), views, upvotes/downvotes; optional analyst enrichment via parseforge/naver-finance-scraper."
+      url_template: "https://finance.naver.com/item/board.naver?code={short_code}"
+      max_pages_per_ticker: 4
+
+    telegram_kr:
+      actor_id: "apify/cheerio-scraper"
+      alternate_actor_id: "tri_angle/telegram-scraper"
+      exchange: "KRX"
+      display_name: "Telegram (KR Equities)"
+      description: "Scrapes public South Korean equity / KOSPI Telegram channels via https://t.me/s/<channel> (FREE official Apify actor; extracts text, UTC timestamps, views, subscriber counts). Alt paid actor: tri_angle/telegram-scraper."
+      channels:
+        - "stock_messenger"
+        - "hedgecat0301"
+        - "SK_Research_Asset"
+        - "fastest_info1"
+      max_pages_per_channel: 4
+
+    daum_finance:
+      actor_id: "apify/cheerio-scraper"
+      exchange: "KRX"
+      display_name: "Daum Finance Forums"
+      enabled_by_default: false
+      description: "Configurable bonus actor targeting Daum Finance stock discussion rooms."
+      url_template: "https://finance.daum.net/quotes/A{short_code}#talks"
+
+exa:
+  endpoint: "https://api.exa.ai/search"
+  search_type: "auto"
+  num_results_per_ticker: 12
+  preferred_domains:
+    HKEX:
+      - "scmp.com"
+      - "bloomberg.com"
+      - "reuters.com"
+      - "aastocks.com"
+      - "etnet.com.hk"
+      - "cnbc.com"
+      - "ft.com"
+      - "caixinglobal.com"
+    KRX:
+      - "reuters.com"
+      - "bloomberg.com"
+      - "koreaherald.com"
+      - "koreatimes.co.kr"
+      - "pulsenews.co.kr"
+      - "kedglobal.com"
+      - "yna.co.kr"
+      - "mk.co.kr"
